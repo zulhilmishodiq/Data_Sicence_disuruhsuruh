@@ -4,14 +4,14 @@ Dokumen ini menjelaskan cara menggunakan aplikasi dasbor analitik **DisuruhSuruh
 
 ## 1. Mengakses Aplikasi yang Sudah Di-*Deploy*
 
-1. Buka tautan aplikasi web/dasbor yang sudah dibagikan tim (`[link aplikasi/dasbor yang di-deploy]`).
+1. Buka tautan aplikasi web/dasbor yang sudah dibagikan: https://disuruhsuruh-analytics-dashboard-nszaksqh8d238hpve2wfjg.streamlit.app/interactive_analisis 
 2. Tunggu hingga halaman awal selesai memuat dataset aktif (secara bawaan menggunakan pencatatan orderan manual Excel Oktober dan November 2026).
-3. Jika aplikasi berjalan di balik portal/autentikasi tim Full-Stack, masuk menggunakan akun yang disediakan lalu buka menu analitik/dasbor.
+3. Jika aplikasi berjalan di balik portal/autentikasi, masuk menggunakan akun yang disediakan lalu buka menu analitik/dasbor.
 
 ## 2. Memperbarui Data Bulanan di Aplikasi
 
 1. Buka halaman utama / menu manajemen data pada dasbor.
-2. Pilih berkas pencatatan orderan Excel/CSV bulan baru (pastikan struktur kolom sesuai format DisuruhSuruh).
+2. Pilih berkas pencatatan orderan Excel/CSV bulanan yang berada di lokasi: data/active/Pencatatan_Orederan_disuruhsuruh...
 3. Unggah berkas dan periksa pesan status:
    * **Berhasil:** Dataset aktif diperbarui dan berkas sebelumnya diarsipkan agar tidak tertimpa.
    * **Gagal / Peringatan:** Periksa kembali nama kolom atau format berkas; dataset aktif tetap dipertahankan tanpa terhapus.
