@@ -1,4 +1,4 @@
-# Data Science DisuruhSuruh (`Data_Science_Disuruhsuruh`)
+# Data Science DisuruhSuruh
 
 Dokumentasi awal untuk pekerjaan tim Data Science pada layanan operasional lokal DisuruhSuruh (Kota Samarinda). Repositori ini berfokus pada penyediaan dataset terkalibrasi, analisis data, serta komponen analitik pendukung dashboard (bukan penggabungan lintas divisi di luar cakupan Data Science).
 
