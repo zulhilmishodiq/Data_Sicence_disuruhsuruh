@@ -166,7 +166,6 @@ with col_m1:
             f"{m} ({'lebih terang' if i % 2 == 0 else 'lebih gelap'})"
             for i, m in enumerate(months_sorted)
         )
-        st.markdown(f'<div class="legend-strip">Nuansa bulan: <strong>{shade_info}</strong></div>', unsafe_allow_html=True)
 
 with col_m2:
     st.markdown("**Tren Pesanan Selesai Harian**")
