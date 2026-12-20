@@ -11,7 +11,7 @@ Dokumen ini menjelaskan cara menggunakan aplikasi dasbor analitik **DisuruhSuruh
 ## 2. Memperbarui Data Bulanan di Aplikasi
 
 1. Buka halaman utama / menu manajemen data pada dasbor.
-2. Pilih berkas pencatatan orderan Excel/CSV bulanan yang berada di lokasi: data/active/Pencatatan_Orederan_disuruhsuruh...
+2. Pilih berkas pencatatan orderan Excel/CSV bulanan yang berada di lokasi: data/active/Pencatatan_Orderan_disuruhsuruh...
 3. Unggah berkas dan periksa pesan status:
    * **Berhasil:** Dataset aktif diperbarui dan berkas sebelumnya diarsipkan agar tidak tertimpa.
    * **Gagal / Peringatan:** Periksa kembali nama kolom atau format berkas; dataset aktif tetap dipertahankan tanpa terhapus.
