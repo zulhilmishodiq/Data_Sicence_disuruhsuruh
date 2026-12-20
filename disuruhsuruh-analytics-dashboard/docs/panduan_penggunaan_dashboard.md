@@ -4,7 +4,7 @@ Dokumen ini menjelaskan cara menggunakan aplikasi dasbor analitik **DisuruhSuruh
 
 ## 1. Mengakses Aplikasi yang Sudah Di-*Deploy*
 
-1. Buka tautan aplikasi web/dasbor yang sudah dibagikan: https://disuruhsuruh-analytics-dashboard-nszaksqh8d238hpve2wfjg.streamlit.app/interactive_analisis 
+1. Buka tautan aplikasi web/dasbor yang sudah dibagikan: https://disuruhsuruh-analytics-dashboard-nszaksqh8d238hpve2wfjg.streamlit.app/
 2. Tunggu hingga halaman awal selesai memuat dataset aktif (secara bawaan menggunakan pencatatan orderan manual Excel Oktober dan November 2026).
 3. Jika aplikasi berjalan di balik portal/autentikasi, masuk menggunakan akun yang disediakan lalu buka menu analitik/dasbor.
 
